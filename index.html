@@ -72,11 +72,12 @@
   }
   #toast.on { opacity: 1; }
 
-  button {
+  button, .star-link {
     font: inherit; color: var(--text); background: rgba(255,255,255,0.16); border: 1px solid rgba(255,255,255,0.3);
     border-radius: 999px; padding: 4px 12px; cursor: pointer; pointer-events: auto;
   }
-  button:hover { background: rgba(255,255,255,0.26); }
+  button:hover, .star-link:hover { background: rgba(255,255,255,0.26); }
+  .star-link { display: inline-block; margin-top: 16px; padding: 8px 14px; text-decoration: none; }
   button.primary {
     background: var(--accent); border-color: transparent; padding: 12px 34px; font-size: 20px; font-weight: 600;
     box-shadow: 0 6px 20px rgba(232,80,58,.45);
@@ -163,6 +164,7 @@
       <button class="primary" id="goLucni" disabled>Luční hora · <span id="lucniAlt"></span> m<small>klidnější výšlap</small></button>
     </div>
     <div class="keys" id="startKeys"></div>
+    <a class="star-link" href="https://github.com/romanzdk/horska-tura" target="_blank" rel="noopener">Dát hvězdičku na GitHubu</a>
   </div>
 </div>
 
